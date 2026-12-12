@@ -29,8 +29,7 @@ export default function AboutMe({ onClose }: AboutMeProps) {
       </div>
 
       <p className="about-me-thanks">
-        Bardzo dziękuję, że przyszliście na mój referat
-        podczas konferencji Elements!
+        Bardzo dziękuję, że przyszliście na mój referat!
       </p>
 
       <p>
